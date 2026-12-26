@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://qalam-unbound.pages.dev/sitemap.xml
+Sitemap: https://qalam-unbound.com100v.workers.dev/sitemap.xml
