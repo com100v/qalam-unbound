@@ -797,7 +797,7 @@
         renderShowcaseBooks();
 
         const slug = title.toLowerCase().replace(/[^a-z0-9]+/g, '-');
-        const directShareUrl = `https://pages.dev{encodeURIComponent(slug)}&id=${newId}`;
+        const directShareUrl = `https://qalam-unbound.com100v.workers.dev{encodeURIComponent(slug)}&id=${newId}`;
         document.getElementById('generatedRefUrl').value = directShareUrl;
 
         const mailSubject = encodeURIComponent(`🎉 Congratulations ${author}! "${title}" is Approved & Live on QalamUnbound`);
